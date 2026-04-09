@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="stylesheet" href="style.css">
+  <title>References</title>
+</head>
+
+<body>
+  <nav>
+    <div id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="Microplastics.html">Microplastics</a>
+      <a href="Environmental impact.html">Environmental Impact</a>
+      <a href="Health Impact.html">Health Impact</a>
+      <a href="Future directions.html">Future directions</a>
+      <a href="fun facts.html">fun facts</a>
+      <a href="quiz.html">quiz</a>
+      <a href="References.html">References</a>
+      <a href="About.html">About</a>
+    </div>
+    <span class="hamburger" onclick="toggleMenu()">&#9776;</span>
+  </nav>
+
+  <script>
+    function toggleMenu() {
+      var links = document.getElementById("nav-links");
+      if (links.style.display === "none" || links.style.display === "") {
+        links.style.display = "flex";
+        links.style.flexDirection = "column";
+      } else {
+        links.style.display = "none";
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('.zoomable').forEach(item => {
+        item.addEventListener('click', () => {
+          item.classList.toggle('zoomed');
+        });
+      });
+
+      const heading = document.querySelector('.intro-content h1');
+      if (heading) {
+        const text = heading.textContent.trim();
+        heading.innerHTML = '';
+        text.split('').forEach((char, i) => {
+          const span = document.createElement('span');
+          span.textContent = char;
+          if (char === ' ') span.innerHTML = '&nbsp;';
+          span.style.display = 'inline-block';
+          span.style.opacity = '0';
+          span.style.animation = `dropLetter 0.4s ease forwards ${i * 0.05}s`;
+          heading.appendChild(span);
+        });
+      }
+    });
+  </script>
+
+  <div class="intro-section" style="background-image: url('New folder/ocean.jpg');">
+    <div class="intro-overlay"></div>
+    <div class="intro-content">
+      <h1
+        style="background: rgba(255,255,255,0.7); color: black; max-width: 800px; margin: 0 auto; padding: 20px; border-radius: 15px; font-size: 55px; text-shadow: none;">
+        References</h1>
+      <p style="font-size: 22px; color: white; font-weight: bold;">Academic sources and research used for this project.
+      </p>
+    </div>
+  </div>
+
+  <div class="card">
+    <ul class="custom-bullet-list">
+      <li>Ashokkumar, V., Chandramughi, V.P., Mohanty, K. and Gummadi, S.N. (2025) ‘Microplastic pollution: Critical
+        analysis of global hotspots and their impact on health and ecosystems’. Journal of Environmental Management,
+        [online] 381, p.124995. doi:https://doi.org/10.1016/j.jenvman.2025.124995.</li>
+      <li>Borriello, L., Scivicco, M., Cacciola, N.A., Esposito, F., Severino, L. and Cirillo, T. (2023) ‘Microplastics,
+        a Global Issue: Human Exposure through Environmental and Dietary’ Sources. Foods, [online] 12(18), p.3396.
+        doi:https://doi.org/10.3390/foods12183396.</li>
+      <li>Donnelly, C. (2024) 2024 Update: Key Facts and Trends on Ocean Pollution. [online] GreenMatch.co.uk. Available
+        at: https://www.greenmatch.co.uk/ocean-pollution-facts. [Accessed date: 1st April 2026]</li>
+      <li>https://www.facebook.com/unep (2025). Everything you should know about microplastics. [online] UNEP. Available
+        at: https://www.unep.org/news-and-stories/story/everything-you-should-know-about-microplastics. [Accessed date:
+        1st April 2026]</li>
+      <li>İbrahim, Y. and Kazu (2021) ‘The Effect of Stem Education on Academic Performance: A Meta-Analysis Study Cemre
+        KURTOĞLU YALÇIN’. The Turkish Online Journal of Educational Technology, [online] 20(4). Available at:
+        https://files.eric.ed.gov/fulltext/EJ1313488.pdf. [Accessed date: 1st April 2026]</li>
+      <li>Jones, M., Geiger, V., Falloon, G., Fraser, S., Beswick, K., Holland-Twining, B. and Vesife Hatisaru (2024)
+        ‘Learning contexts and visions for STEM in schools’. International Journal of Science Education, 47(3), pp.1–21.
+        doi:https://doi.org/10.1080/09500693.2024.2323032.</li>
+      <li>Kaur, S., Singh, Z. and Singh, B. (2025) ‘Plastic-eating Bacteria as a Remedy for Plastic Pollution’. [online]
+        4(1), pp.14–20. doi:https://doi.org/10.5281/zenodo.14584887.</li>
+      <li>Lamichhane, G., Acharya, A., Marahatha, R., Modi, B., Paudel, R., Adhikari, A., Raut, B.K., Aryal, S. and
+        Parajuli, N. (2022) ‘Microplastics in environment: Global concern, challenges, and controlling measures’.
+        International Journal of Environmental Science and Technology, [online] 20(4), pp.4673–4694.
+        doi:https://doi.org/10.1007/s13762-022-04261-1.</li>
+      <li>Myers, J. and North, M. (2025) Microplastics: Are We Facing a New Health Crisis – and What Can Be Done about
+        it? [online] World Economic Forum. Available at:
+        https://www.weforum.org/stories/2025/02/how-microplastics-get-into-the-food-chain/. [Accessed date: 1st April
+        2026]</li>
+      <li>Nugraha, M.G., Kidman, G. and Tan, H. (2024) ‘Interdisciplinary STEM education foundational concepts:
+        Implementation for knowledge creation’. Eurasia Journal of Mathematics, Science and Technology Education,
+        20(10), p.em2523. doi:https://doi.org/10.29333/ejmste/15471.</li>
+      <li>Prabhu, P.P., Pan, K. and Krishnan, J.N. (2022) ‘Microplastics: Global occurrence, impact, characteristics and
+        sorting’. Frontiers in Marine Science, 9. doi:https://doi.org/10.3389/fmars.2022.893641.</li>
+      <li>Savchuk, K. (2025) What’s the deal with microplastics, the material that ‘never goes away’? [online] News
+        Center. Available at:
+        https://med.stanford.edu/news/insights/2025/01/microplastics-in-body-polluted-tiny-plastic-fragments.html.
+        [Accessed date: 1st April 2026]</li>
+      <li>Ziani, K., Ioniță-Mîndrican, C.-B., Mititelu, M., Neacșu, S.M., Negrei, C., Moroșan, E., Drăgănescu, D. and
+        Preda, O.-T. (2023) ‘Microplastics: A Real Global Threat for Environment and Food Safety: A State of the Art
+        Review’. Nutrients, [online] 15(3), p.617. doi:https://doi.org/10.3390/nu15030617.</li>
+    </ul>
+  </div>
+
+</body>
+
+</html>

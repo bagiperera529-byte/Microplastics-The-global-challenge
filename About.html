@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <title>About This Website</title>
+</head>
+
+<body>
+  <nav>
+    <div id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="Microplastics.html">Microplastics</a>
+      <a href="Environmental impact.html">Environmental Impact</a>
+      <a href="Health Impact.html">Health Impact</a>
+      <a href="Future directions.html">Future directions</a>
+      <a href="fun facts.html">fun facts</a>
+      <a href="quiz.html">quiz</a>
+      <a href="References.html">References</a>
+      <a href="About.html">About</a>
+    </div>
+    <span class="hamburger" onclick="toggleMenu()">&#9776;</span>
+  </nav>
+
+  <script>
+    function toggleMenu() {
+      var links = document.getElementById("nav-links");
+      if (links.style.display === "none" || links.style.display === "") {
+        links.style.display = "flex";
+        links.style.flexDirection = "column";
+      } else {
+        links.style.display = "none";
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('.zoomable').forEach(item => {
+        item.addEventListener('click', () => {
+          item.classList.toggle('zoomed');
+        });
+      });
+
+      const heading = document.querySelector('.intro-content h1');
+      if (heading) {
+        const text = heading.textContent.trim();
+        heading.innerHTML = '';
+        text.split('').forEach((char, i) => {
+          const span = document.createElement('span');
+          span.textContent = char;
+          if (char === ' ') span.innerHTML = '&nbsp;';
+          span.style.display = 'inline-block';
+          span.style.opacity = '0';
+          span.style.animation = `dropLetter 0.4s ease forwards ${i * 0.05}s`;
+          heading.appendChild(span);
+        });
+      }
+    });
+  </script>
+
+  <div class="intro-section" style="background-image: url('New folder/handhand.jpg');">
+    <div class="intro-overlay"></div>
+    <div class="intro-content">
+      <h1
+        style="background: rgba(255,255,255,0.7); color: black; max-width: 800px; margin: 0 auto; padding: 20px; border-radius: 15px; font-size: 55px; text-shadow: none;">
+        About This Website</h1>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="highlight-box" style="padding: 30px; margin-bottom: 30px;">
+      <h3 style="text-align: center; color: #1a237e;">A Global Mission</h3>
+      <p style="text-align: center; font-size: 19px; line-height: 1.8; color: #2c3e50; font-weight: bold;">
+        This website was created to raise awareness about microplastic pollution and its impact on the environment and
+        human health. It aims to educate users about the sources, effects, and possible solutions to this growing global
+        issue.
+      </p>
+      <p
+        style="text-align: center; font-size: 19px; line-height: 1.8; color: #2c3e50; font-weight: bold; margin-top: 20px;">
+        The content includes information on how microplastics are formed, their presence in water and food systems, and
+        modern detection methods. This project was developed to promote environmental responsibility and encourage
+        sustainable practices.
+      </p>
+    </div>
+
+    <div class="contact-icons">
+      <h3 style="color: #1a237e; margin-bottom: 10px;">Contact For more information:</h3>
+
+      <a href="mailto:bagiperera529@gmail.com" class="contact-item">
+        <i class="fas fa-envelope" style="color: #ea4335;"></i> bagiperera529@gmail.com
+      </a>
+
+      <a href="https://www.linkedin.com/search/results/all/?keywords=Bhagyaperera" target="_blank" class="contact-item">
+        <i class="fab fa-linkedin" style="color: #0077b5;"></i> Bhagyaperera
+      </a>
+    </div>
+  </div>
+
+</body>
+
+</html>

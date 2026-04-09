@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<link rel="stylesheet" href="style.css">
+<title> Quiz </title>
+</head>
+
+<body>
+<nav style="background-color:#2c3e50; padding:15px;">
+  <a href="index.html" >Home</a>
+  <a href="Microplastics.html">Microplastics</a>
+  <a href="Environmental impact.html" >Environmental Impact</a>
+  <a href="Social Impact.html">Social Impact</a>
+  <a href="Future directions.html">Future directions</a>
+  <a href="fun facts.html" >fun facts</a>
+  <a href="quiz.html">quiz</a>
+</nav>
+
+
+<h1>Microplastics Quiz</h1>
+
+  <ol>
+    <li>What size are microplastics?</li>
+    <li>Where are microplastics commonly found?</li>
+    <li>How do microplastics form?</li>
+    <li>Name one source of microplastics in food.</li>
+    <li>Why are microplastics harmful?</li>
+    <li>How can individuals reduce plastic pollution?</li>
+    <li>What ecosystems are affected by microplastics?</li>
+  </ol>
+  
+
+
+
+</body>
+
+</html>

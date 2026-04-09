@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<link rel="stylesheet" href="style.css">
+<title> Environmental impact </title>
+</head>
+
+<body>
+<nav style="background-color:#2c3e50; padding:15px;">
+  <a href="index.html" >Home</a>
+  <a href="Microplastics.html">Microplastics</a>
+  <a href="Environmental impact.html" >Environmental Impact</a>
+  <a href="Social Impact.html">Social Impact</a>
+  <a href="Future directions.html">Future directions</a>
+  <a href="fun facts.html" >fun facts</a>
+  <a href="quiz.html">quiz</a>
+</nav>
+
+
+
+
+<h1>Environmental Impact of Microplastics</h1>
+
+<h2>Formation of Microplastics</h2>
+
+<p>
+Microplastics are formed when larger plastic materials break down due to sunlight,
+    physical abrasion, and environmental conditions.
+  </p>
+
+
+<h2>Contribution to Pollution</h2>
+ <p>
+    These particles accumulate in ecosystems and are difficult to remove,
+    contributing significantly to global plastic pollution.
+  </p>
+
+<h2>Where are Microplastics Found?</h2>
+  <ul>
+    <li><strong>Oceans:</strong> Found in marine organisms and seawater</li>
+    <li><strong>Freshwater:</strong> Present in rivers and lakes</li>
+    <li><strong>Soil:</strong> From agricultural and waste sources</li>
+    <li><strong>Air:</strong> Carried as tiny airborne particles</li>
+  </ul>
+
+<h2>Food Chain Movement</h2>
+<p>
+    Microplastics enter the food chain when small organisms consume them.
+    These particles then move up to larger animals and eventually humans.
+  </p>
+
+
+</body>
+
+</html>
+

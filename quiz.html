@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="stylesheet" href="style.css">
+  <title>Quiz</title>
+</head>
+
+<body>
+  <nav>
+    <div id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="Microplastics.html">Microplastics</a>
+      <a href="Environmental impact.html">Environmental Impact</a>
+      <a href="Health Impact.html">Health Impact</a>
+      <a href="Future directions.html">Future directions</a>
+      <a href="fun facts.html">fun facts</a>
+      <a href="quiz.html">quiz</a>
+      <a href="References.html">References</a>
+      <a href="About.html">About</a>
+    </div>
+    <span class="hamburger" onclick="toggleMenu()">&#9776;</span>
+  </nav>
+
+  <script>
+    function toggleMenu() {
+      var links = document.getElementById("nav-links");
+      if (links.style.display === "none" || links.style.display === "") {
+        links.style.display = "flex";
+        links.style.flexDirection = "column";
+      } else {
+        links.style.display = "none";
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      document.querySelectorAll('.zoomable').forEach(item => {
+        item.addEventListener('click', () => {
+          item.classList.toggle('zoomed');
+        });
+      });
+
+      const heading = document.querySelector('.intro-content h1');
+      if (heading) {
+        const text = heading.textContent.trim();
+        heading.innerHTML = '';
+        text.split('').forEach((char, i) => {
+          const span = document.createElement('span');
+          span.textContent = char;
+          if (char === ' ') span.innerHTML = '&nbsp;';
+          span.style.display = 'inline-block';
+          span.style.opacity = '0';
+          span.style.animation = `dropLetter 0.4s ease forwards ${i * 0.05}s`;
+          heading.appendChild(span);
+        });
+      }
+    });
+  </script>
+
+  <div class="intro-section contain-header" style="background-image: url('New folder/q.jpg'); height: 350px;">
+    <div class="intro-overlay"></div>
+    <div class="intro-content">
+      <h1 style="background: rgba(255,255,255,0.7); color: black; max-width: 800px; margin: 0 auto; padding: 20px; border-radius: 15px; font-size: 55px; text-shadow: none;">
+        Microplastics Quiz</h1>
+      <p style="font-size: 22px; color: white; font-weight: bold;">Test your knowledge about the invisible pollution.</p>
+    </div>
+  </div>
+
+  <div class="quiz-wrapper" style="max-width: 800px; margin: 40px auto; text-align: center;">
+
+    <style>
+      .quiz-wrapper .card {
+        cursor: pointer;
+        text-align: left;
+        margin-bottom: 60px;
+        border: 2px solid #81d4fa !important;
+        box-shadow: 0 0 15px rgba(129, 212, 250, 0.6) !important;
+        transition: transform 0.3s ease;
+      }
+      
+      .quiz-wrapper .card:hover {
+        transform: translateY(-5px);
+      }
+
+      .quiz-wrapper h3 {
+        font-size: 22px;
+        text-transform: none;
+        margin-bottom: 5px;
+        color: #2c3e50;
+        font-weight: bold;
+      }
+
+      .options {
+        margin-top: 15px;
+        display: none;
+      }
+
+      .option {
+        background-color: white;
+        padding: 15px;
+        margin: 10px 0;
+        border-radius: 10px;
+        border: 1px solid #e0eafc;
+        cursor: pointer;
+        font-size: 18px;
+        color: #333;
+        font-weight: bold;
+        transition: all 0.2s;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        display: flex;
+        align-items: center;
+      }
+
+      .option:hover {
+        background-color: #f0f7ff;
+        border-color: #81d4fa;
+      }
+
+      .option::before {
+        content: "";
+        display: inline-block;
+        width: 12px;
+        height: 12px;
+        background-color: #ff4d4d;
+        border-radius: 50%;
+        margin-right: 15px;
+      }
+    </style>
+
+    <!-- Question 1 -->
+    <div class="card highlight-box" onclick="toggleOptions(this)">
+      <h3>1. What are microplastics?</h3>
+      <div class="options">
+        <div class="option" onclick="checkAnswer(event, this, true)">A) Plastic particles smaller than 5 mm</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">B) Large plastic waste</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">C) Natural particles</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">D) Metal fragments</div>
+      </div>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="card highlight-box" onclick="toggleOptions(this)">
+      <h3>2. Which of the following is a source of microplastics?</h3>
+      <div class="options">
+        <div class="option" onclick="checkAnswer(event, this, false)">A) Plastic bottles</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">B) Synthetic clothing</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">C) Cosmetic microbeads</div>
+        <div class="option" onclick="checkAnswer(event, this, true)">D) All of the above</div>
+      </div>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="card highlight-box" onclick="toggleOptions(this)">
+      <h3>3. Microplastics can be found in:</h3>
+      <div class="options">
+        <div class="option" onclick="checkAnswer(event, this, false)">A) Oceans only</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">B) Soil only</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">C) Air only</div>
+        <div class="option" onclick="checkAnswer(event, this, true)">D) All of the above</div>
+      </div>
+    </div>
+
+    <!-- Question 4 -->
+    <div class="card highlight-box" onclick="toggleOptions(this)">
+      <h3>4. How do microplastics enter the human body?</h3>
+      <div class="options">
+        <div class="option" onclick="checkAnswer(event, this, false)">A) Through food</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">B) Through water</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">C) Through air</div>
+        <div class="option" onclick="checkAnswer(event, this, true)">D) All of the above</div>
+      </div>
+    </div>
+
+    <!-- Question 5 -->
+    <div class="card highlight-box" onclick="toggleOptions(this)">
+      <h3>5. Which type of microplastics are formed from the breakdown of larger plastics?</h3>
+      <div class="options">
+        <div class="option" onclick="checkAnswer(event, this, false)">A) Primary microplastics</div>
+        <div class="option" onclick="checkAnswer(event, this, true)">B) Secondary microplastics</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">C) Natural plastics</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">D) Organic particles</div>
+      </div>
+    </div>
+
+    <!-- Question 6 -->
+    <div class="card highlight-box" onclick="toggleOptions(this)">
+      <h3>6. Which everyday activity can release microplastics?</h3>
+      <div class="options">
+        <div class="option" onclick="checkAnswer(event, this, true)">A) Washing synthetic clothes</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">B) Eating fruits</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">C) Drinking milk</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">D) Walking outdoors</div>
+      </div>
+    </div>
+
+    <!-- Question 7 -->
+    <div class="card highlight-box" onclick="toggleOptions(this)">
+      <h3>7. Microplastics can move through the:</h3>
+      <div class="options">
+        <div class="option" onclick="checkAnswer(event, this, false)">A) Water cycle</div>
+        <div class="option" onclick="checkAnswer(event, this, true)">B) Food chain</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">C) Rock cycle</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">D) Carbon cycle</div>
+      </div>
+    </div>
+
+    <!-- Question 8 -->
+    <div class="card highlight-box" onclick="toggleOptions(this)">
+      <h3>8. Which of the following may be a possible health effect of microplastics?</h3>
+      <div class="options">
+        <div class="option" onclick="checkAnswer(event, this, false)">A) Improved digestion</div>
+        <div class="option" onclick="checkAnswer(event, this, true)">B) Inflammation</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">C) Increased immunity</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">D) Faster metabolism</div>
+      </div>
+    </div>
+
+    <!-- Question 9 -->
+    <div class="card highlight-box" onclick="toggleOptions(this)">
+      <h3>9. Microplastics may carry harmful chemicals such as:</h3>
+      <div class="options">
+        <div class="option" onclick="checkAnswer(event, this, false)">A) Oxygen</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">B) Nitrogen</div>
+        <div class="option" onclick="checkAnswer(event, this, true)">C) Bisphenol A (BPA)</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">D) Water</div>
+      </div>
+    </div>
+
+    <!-- Question 10 -->
+    <div class="card highlight-box" onclick="toggleOptions(this)">
+      <h3>10. What is one way to reduce microplastic pollution?</h3>
+      <div class="options">
+        <div class="option" onclick="checkAnswer(event, this, false)">A) Increase plastic use</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">B) Burn plastic waste</div>
+        <div class="option" onclick="checkAnswer(event, this, true)">C) Reduce single-use plastics</div>
+        <div class="option" onclick="checkAnswer(event, this, false)">D) Ignore plastic waste</div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const descriptions = [
+      "Microplastics are defined as plastic particles smaller than 5 mm in size.",
+      "Microplastics originate from multiple sources, including breakdown of plastic waste and cosmetic microbeads.",
+      "Microplastics have been detected in oceans, soil, and even the atmosphere.",
+      "Humans are exposed through ingestion of contaminated food/water and inhalation.",
+      "Secondary microplastics are formed when larger plastic items degrade.",
+      "Washing synthetic textiles releases microfibers, a major source of microplastics.",
+      "Microplastics can be transferred up the food chain to larger animals and humans.",
+      "Studies suggest microplastics may trigger inflammation and oxidative stress.",
+      "Microplastics can act as carriers for toxic chemicals like BPA.",
+      "Reducing single-use plastics significantly lowers the amount of plastic entering the environment."
+    ];
+
+    function toggleOptions(element) {
+      const optionsDiv = element.querySelector('.options');
+      optionsDiv.style.display = (optionsDiv.style.display === "none" || optionsDiv.style.display === "") ? "block" : "none";
+    }
+
+    function checkAnswer(event, element, isCorrect) {
+      event.stopPropagation();
+      const optionsContainer = element.parentElement;
+      const allOptions = optionsContainer.querySelectorAll('.option');
+      allOptions.forEach(opt => {
+        const mark = opt.querySelector('.mark');
+        if (mark) mark.remove();
+        const noteBtn = opt.querySelector('.note-btn');
+        if (noteBtn) noteBtn.remove();
+        const descBox = opt.querySelector('.desc-box');
+        if (descBox) descBox.remove();
+      });
+
+      const markSpan = document.createElement('span');
+      markSpan.className = 'mark';
+      if (isCorrect) {
+        markSpan.innerHTML = '✔ ';
+        markSpan.style.color = 'green';
+        markSpan.style.fontWeight = 'bold';
+        showCelebration();
+        
+        const card = element.closest('.card');
+        const cards = Array.from(document.querySelectorAll('.quiz-wrapper .card'));
+        const questionIndex = cards.indexOf(card);
+
+        const noteBtn = document.createElement('span');
+        noteBtn.className = 'note-btn';
+        noteBtn.innerHTML = '📝 Note';
+        noteBtn.style.color = '#0056b3';
+        noteBtn.style.textDecoration = 'underline';
+        noteBtn.style.marginLeft = '15px';
+        noteBtn.onclick = function (e) {
+          e.stopPropagation();
+          let descBox = element.querySelector('.desc-box');
+          if (!descBox) {
+            descBox = document.createElement('div');
+            descBox.className = 'desc-box';
+            descBox.style.marginTop = '10px';
+            descBox.style.padding = '10px';
+            descBox.style.backgroundColor = '#eef';
+            descBox.style.borderRadius = '5px';
+            descBox.style.fontWeight = 'normal';
+            descBox.style.color = '#333';
+            descBox.innerHTML = descriptions[questionIndex];
+            element.appendChild(descBox);
+          } else {
+            descBox.remove();
+          }
+        };
+        element.appendChild(noteBtn);
+      } else {
+        markSpan.innerHTML = '✘ ';
+        markSpan.style.color = 'red';
+        markSpan.style.fontWeight = 'bold';
+      }
+      element.prepend(markSpan);
+    }
+
+    function showCelebration() {
+      const pop = document.createElement('div');
+      pop.innerHTML = '🎉🥳✨';
+      pop.style.position = 'fixed';
+      pop.style.top = '50%'; pop.style.left = '50%';
+      pop.style.transform = 'translate(-50%, -50%)';
+      pop.style.fontSize = '100px'; pop.style.zIndex = '9999';
+      pop.style.pointerEvents = 'none';
+      pop.style.transition = 'opacity 1.5s ease-out, transform 1.5s ease-out';
+      document.body.appendChild(pop);
+      setTimeout(() => {
+        pop.style.opacity = '0';
+        pop.style.transform = 'translate(-50%, -150%) scale(1.5)';
+      }, 50);
+      setTimeout(() => pop.remove(), 1600);
+    }
+  </script>
+
+</body>
+
+</html>

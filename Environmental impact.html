@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <title>Environmental Impact</title>
+</head>
+
+<body>
+  <nav>
+    <div id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="Microplastics.html">Microplastics</a>
+      <a href="Environmental impact.html">Environmental Impact</a>
+      <a href="Health Impact.html">Health Impact</a>
+      <a href="Future directions.html">Future directions</a>
+      <a href="fun facts.html">fun facts</a>
+      <a href="quiz.html">quiz</a>
+      <a href="References.html">References</a>
+      <a href="About.html">About</a>
+    </div>
+    <span class="hamburger" onclick="toggleMenu()">&#9776;</span>
+  </nav>
+
+  <script>
+    function toggleMenu() {
+      var links = document.getElementById("nav-links");
+      if (links.style.display === "none" || links.style.display === "") {
+        links.style.display = "flex";
+        links.style.flexDirection = "column";
+      } else {
+        links.style.display = "none";
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('.zoomable').forEach(item => {
+        item.addEventListener('click', () => {
+          item.classList.toggle('zoomed');
+        });
+      });
+
+      const heading = document.querySelector('.intro-content h1');
+      if (heading) {
+        const text = heading.textContent.trim();
+        heading.innerHTML = '';
+        text.split('').forEach((char, i) => {
+          const span = document.createElement('span');
+          span.textContent = char;
+          if (char === ' ') span.innerHTML = '&nbsp;';
+          span.style.display = 'inline-block';
+          span.style.opacity = '0';
+          span.style.animation = `dropLetter 0.4s ease forwards ${i * 0.05}s`;
+          heading.appendChild(span);
+        });
+      }
+    });
+  </script>
+
+  <div class="intro-section" style="background-image: url('New folder/ocean.jpg');">
+    <div class="intro-overlay"></div>
+    <div class="intro-content">
+      <h1
+        style="background: rgba(255,255,255,0.7); color: black; max-width: 800px; margin: 0 auto; padding: 20px; border-radius: 15px; font-size: 55px; text-shadow: none;">
+        Environmental Impact</h1>
+      <p style="font-size: 20px; max-width: 850px; margin: 0 auto; color: white; font-weight: bold; line-height: 1.6;">
+        Microplastics have become widespread across global environmental “hotspots,” particularly in marine and
+        freshwater systems. Their presence is linked to increasing plastic production, poor waste management, and
+        environmental degradation.
+      </p>
+    </div>
+  </div>
+
+  <div class="card highlight-box" style="margin-bottom: 30px;">
+    <h2 style="color: #1a237e; text-align: center; font-style: normal; font-size: 28px; line-height: 1.6; margin: 0;">
+      Microplastics are a major cause of ocean pollution. Here are some statistics of 2025 to understand how dangerous this concern is:
+    </h2>
+  </div>
+
+  <div class="card">
+    <div class="two-col-grid">
+      <div class="stat-box">
+        <ul class="custom-bullet-list" style="background: transparent; box-shadow: none;">
+          <li style="background: rgba(255,255,255,0.1); color: white;">An estimated 75 to 199 million tonnes of plastic
+            is currently in the ocean.</li>
+          <li style="background: rgba(255,255,255,0.1); color: white;">92% of microplastics have been found in 60% of
+            fish that we consume each year and are linked to health risks such as cancer, infertility, and nervous
+            system damage.</li>
+          <li style="background: rgba(255,255,255,0.1); color: white;">Asia is responsible for 81% of ocean plastic
+            pollution due to poor waste management, single-use plastics and inadequate recycling centres.</li>
+          <li style="background: rgba(255,255,255,0.1); color: white;">Over 3 billion people depend on the ocean for
+            livelihoods, yet pollution has led to declining fish stocks and job losses in affected communities.</li>
+          <li style="background: rgba(255,255,255,0.1); color: white;">The Ocean CleanUp is aiming to remove 90% of
+            floating waste by 2040 and has successfully removed 11.5 million kilos of waste so far.</li>
+        </ul>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 20px;">
+        <img src="New folder/stats.PNG" alt="Statistics Graphic" class="float-anim hover-zoom"
+          style="width: 100%; border-radius: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.2);">
+        <img src="New folder/most.PNG" alt="Most Graphic" class="float-anim hover-zoom"
+          style="width: 100%; border-radius: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.2);">
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3 style="color: #1a237e; text-align: left;">Movement Through the Food Chain</h3>
+    <p
+      style="text-align: left; font-size: 19px; color: #2c3e50; line-height: 1.8; font-weight: bold; margin-bottom: 20px;">
+       Microplastics can transfer to people by food chain.
+    </p>
+
+    <div class="hover-zoom" style="width: 75%; margin: 30px auto; border-radius: 15px; padding: 10px; background: white; box-shadow: 0 10px 25px rgba(255, 128, 128, 0.5); overflow: hidden; box-sizing: border-box;">
+      <div style="margin-bottom: -60px;">
+        <img src="New folder/foodchain.png" alt="Food Chain Flow" style="width: 100%; border-radius: 5px; padding: 0; margin: 0; box-shadow: none; background: transparent; display: block;">
+      </div>
+    </div>
+
+    <h3 style="color: #1a237e; text-align: left; margin-top: 30px;">Microplastic pollution is strongly increase due to;</h3>
+    <ul class="custom-bullet-list">
+      <li><strong>Plastic Use:</strong> unsustainable consumption and dependence on single-use plastics.</li>
+      <li><strong>Disposal Practices:</strong> inadequate waste management and recycling systems.</li>
+    </ul>
+
+    <div class="highlight-box" style="padding: 20px; text-align: center; margin-top: 30px;">
+      <p style="text-align: center; font-size: 24px; color: #c0392b; line-height: 1.8; font-weight: bold; margin: 0;">
+        Because microplastics degrade very slowly, they persist in ecosystems for long periods, continuously affecting
+        biodiversity, ecological balance, and environmental health!
+      </p>
+    </div>
+
+    <center style="margin-top: 40px;">
+      <a href="https://www.youtube.com/watch?v=bM_ojPHYyCg" class="video-button" target="_blank"><i class="fab fa-youtube" style="color: #ff0000; font-size: 1.2em; vertical-align: middle; margin-right: 8px;"></i> Watch More!</a>
+    </center>
+  </div>
+
+</body>
+
+</html>

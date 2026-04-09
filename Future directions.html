@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <title>Future Directions & Solutions</title>
+</head>
+
+<body>
+  <nav>
+    <div id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="Microplastics.html">Microplastics</a>
+      <a href="Environmental impact.html">Environmental Impact</a>
+      <a href="Health Impact.html">Health Impact</a>
+      <a href="Future directions.html">Future directions</a>
+      <a href="fun facts.html">fun facts</a>
+      <a href="quiz.html">quiz</a>
+      <a href="References.html">References</a>
+      <a href="About.html">About</a>
+    </div>
+    <span class="hamburger" onclick="toggleMenu()">&#9776;</span>
+  </nav>
+
+  <script>
+    function toggleMenu() {
+      var links = document.getElementById("nav-links");
+      if (links.style.display === "none" || links.style.display === "") {
+        links.style.display = "flex";
+        links.style.flexDirection = "column";
+      } else {
+        links.style.display = "none";
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('.zoomable').forEach(item => {
+        item.addEventListener('click', () => {
+          item.classList.toggle('zoomed');
+        });
+      });
+
+      const heading = document.querySelector('.intro-content h1');
+      if (heading) {
+        const text = heading.textContent.trim();
+        heading.innerHTML = '';
+        text.split('').forEach((char, i) => {
+          const span = document.createElement('span');
+          span.textContent = char;
+          if (char === ' ') span.innerHTML = '&nbsp;';
+          span.style.display = 'inline-block';
+          span.style.opacity = '0';
+          span.style.animation = `dropLetter 0.4s ease forwards ${i * 0.05}s`;
+          heading.appendChild(span);
+        });
+      }
+
+      let slideIndexFuture = 0;
+      function showSlidesFuture() {
+        let slides = document.getElementsByClassName("slide-future");
+        if (slides.length === 0) return;
+        for (let i = 0; i < slides.length; i++) {
+          slides[i].style.display = "none";
+        }
+        slideIndexFuture++;
+        if (slideIndexFuture > slides.length) {slideIndexFuture = 1}
+        slides[slideIndexFuture-1].style.display = "block";
+        setTimeout(showSlidesFuture, 3000);
+      }
+      showSlidesFuture();
+    });
+  </script>
+
+  <div class="intro-section"
+    style="background-image: url('New folder/re.jpg'); height: 300px;">
+    <div class="intro-overlay"></div>
+    <div class="intro-content">
+      <h1
+        style="background: rgba(255,255,255,0.7); color: black; max-width: 800px; margin: 0 auto; padding: 20px; border-radius: 15px; font-size: 55px; text-shadow: none;">
+        Future Directions & Solutions</h1>
+      <p style="font-size: 20px; max-width: 850px; margin: 0 auto; color: white; font-weight: bold;">
+        Microplastic pollution requires coordinated global efforts, technological innovation, and behavioral
+        change.
+      </p>
+    </div>
+  </div>
+
+  <div class="slideshow-container">
+    <div class="slide slide-future fade">
+      <img src="New folder/recycle.jpg" alt="Recycling process">
+    </div>
+    <div class="slide slide-future fade">
+      <img src="New folder/collecting.jpg" alt="Collecting plastic">
+    </div>
+    <div class="slide slide-future fade">
+      <img src="New folder/refill" alt="Refilling alternatives">
+    </div>
+    <div class="slide slide-future fade">
+      <img src="New folder/aa.jpg" alt="Plastic alternatives">
+    </div>
+  </div>
+
+  <div class="card" style="padding: 40px;">
+    <h3 style="color: #1a237e; text-align: left; margin-bottom: 30px;">Key Strategies for a Plastic-Free Future</h3>
+    <div style="display: block; width: 100%; margin-bottom: 30px;">
+      <p style="display: block; text-align: left; margin-bottom: 20px; font-size: 22px; color: #2c3e50;"><strong style="display: block; color: #ff4d4d; margin-bottom: 5px;">Reducing Single-Use Plastics:</strong> Promoting sustainable alternatives to decrease plastic entering the environment.</p>
+      <p style="display: block; text-align: left; margin-bottom: 20px; font-size: 22px; color: #2c3e50;"><strong style="display: block; color: #ff4d4d; margin-bottom: 5px;">Improved Waste Management:</strong> Efficient collection, recycling, and disposal methods to prevent plastic breakdown.</p>
+      <p style="display: block; text-align: left; margin-bottom: 20px; font-size: 22px; color: #2c3e50;"><strong style="display: block; color: #ff4d4d; margin-bottom: 5px;">Scientific Advancements:</strong> Focused on detection and removal technologies to monitor and control pollution.</p>
+      <p style="display: block; text-align: left; margin-bottom: 20px; font-size: 22px; color: #2c3e50;"><strong style="display: block; color: #ff4d4d; margin-bottom: 5px;">Public Education:</strong> Environmental stewardship can reduce microplastic generation at the community level.</p>
+      <p style="display: block; text-align: left; margin-bottom: 20px; font-size: 22px; color: #2c3e50;"><strong style="display: block; color: #ff4d4d; margin-bottom: 5px;">Policy Action:</strong> International cooperation to regulate production and address transboundary pollution.</p>
+    </div>
+
+    <div class="cloud-box">
+      <span class="cloud-tag">Did you know?</span>
+      <div class="two-col-grid" style="margin: 0; gap: 20px;">
+        <div style="text-align: left;">
+          <p style="font-size: 19px; color: #2c3e50; font-style: italic; font-weight: bold;">
+            Plastic-eating bacteria have been discovered as a potential solution to plastic pollution, with
+            <strong>Ideonella sakaiensis 201-F6</strong> being one of the most well-known species capable of breaking
+            down plastics.
+          </p>
+        </div>
+        <div>
+          <img src="New folder/bac.png" alt="Plastic eating bacteria" style="width: 100%; border-radius: 15px;">
+        </div>
+      </div>
+    </div>
+
+    <center style="margin-top: 40px;">
+      <a href="https://www.youtube.com/watch?v=c5HfJY23w6c" class="video-button" target="_blank" style="margin: 0 10px;"><i class="fab fa-youtube" style="color: #ff0000; font-size: 1.2em; vertical-align: middle; margin-right: 8px;"></i> Watch More!</a>
+      <a href="https://youtu.be/gXm_3Dq8mVw" class="video-button" target="_blank" style="margin: 0 10px;"><i class="fab fa-youtube" style="color: #ff0000; font-size: 1.2em; vertical-align: middle; margin-right: 8px;"></i> Watch More!</a>
+    </center>
+  </div>
+
+</body>
+
+</html>

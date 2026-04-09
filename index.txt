@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<link rel="stylesheet" href="style.css">
+<title>Microplastics world</title>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Microplastics world</h1>
+
+
+<h2>The Invisible Pollution</h2>
+
+</div>
+
+<div class="card">
+
+<h3>Vision</h3>
+
+<p>
+explores how microplastics affect the environment, human health, and society,
+    and what actions can be taken to reduce their impact.
+</p>
+</div>
+
+<div class="card">
+
+<h4>Mission</h4>
+<p>
+explores how microplastics affect the environment, human health, and society,
+    and what actions can be taken to reduce their impact.
+</p>
+</div>
+
+ <h6>Explore the microplastics world !</h6>
+
+</div>
+<nav >
+  <a href="index.html">Home</a>
+  <a href="Microplastics.html>Microplastics</a>
+  <a href="Environmental impact.html>Environmental Impact</a>
+  <a href="Social Impact.html>Social Impact</a>
+  <a href="Future directions.html>Future directions</a>
+  <a href="fun facts.html>fun Facts</a>
+  <a href="quiz.html>quiz</a>
+</nav>
+
+<button>Click Me</button>
+
+
+</body>
+
+</html>
+

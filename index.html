@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="stylesheet" href="style.css">
+  <title>Microplastics : The global challenge</title>
+  <style>
+    .card {
+      border: 2px solid #4CAF50 !important;
+      box-shadow: 0 0 15px rgba(76, 175, 80, 0.5) !important;
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <div id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="Microplastics.html">Microplastics</a>
+      <a href="Environmental impact.html">Environmental Impact</a>
+      <a href="Health Impact.html">Health Impact</a>
+      <a href="Future directions.html">Future directions</a>
+      <a href="fun facts.html">fun facts</a>
+      <a href="quiz.html">quiz</a>
+      <a href="References.html">References</a>
+      <a href="About.html">About</a>
+    </div>
+    <span class="hamburger" onclick="toggleMenu()">&#9776;</span>
+  </nav>
+
+  <script>
+    function toggleMenu() {
+      var links = document.getElementById("nav-links");
+      if (links.style.display === "none" || links.style.display === "") {
+        links.style.display = "flex";
+        links.style.flexDirection = "column";
+      } else {
+        links.style.display = "none";
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      document.querySelectorAll('.zoomable').forEach(item => {
+        item.addEventListener('click', () => {
+          item.classList.toggle('zoomed');
+        });
+      });
+
+      const heading = document.querySelector('.intro-content h1');
+      if (heading) {
+        const text = heading.getAttribute('data-text') || heading.textContent.trim();
+        heading.innerHTML = '';
+        text.split('').forEach((char, i) => {
+          if (char === '|') {
+            heading.appendChild(document.createElement('br'));
+            return;
+          }
+          const span = document.createElement('span');
+          span.textContent = char;
+          if (char === ' ') span.innerHTML = '&nbsp;';
+          span.style.display = 'inline-block';
+          span.style.opacity = '0';
+          span.style.animation = `dropLetter 0.4s ease forwards ${i * 0.05}s`;
+          heading.appendChild(span);
+        });
+      }
+
+      let slideIndexHome = 0;
+      function showSlidesHome() {
+        let slides = document.getElementsByClassName("slide-home");
+        if (slides.length === 0) return;
+        for (let i = 0; i < slides.length; i++) {
+          slides[i].style.display = "none";
+        }
+        slideIndexHome++;
+        if (slideIndexHome > slides.length) {slideIndexHome = 1}
+        slides[slideIndexHome-1].style.display = "block";
+        setTimeout(showSlidesHome, 3000);
+      }
+      showSlidesHome();
+    });
+  </script>
+
+
+  <div class="intro-section" style="background-image: url('New folder/handhand.jpg'); height: 450px;">
+    <div class="intro-overlay"></div>
+    <div class="intro-content" style="padding-top: 50px;">
+      <h1 data-text="Microplastics:|The global challenge" style="background: rgba(255,255,255,0.7); color: black; max-width: 900px; margin: 0 auto; padding: 20px; border-radius: 15px; font-size: 85px; text-shadow: none; line-height: 1.2;">
+        Microplastics:<br>The global challenge</h1>
+      <p style="font-style: italic; text-align: center; color: white; font-size: 24px;">Tiny particles, big impact on our
+        environment and health.</p>
+    </div>
+  </div>
+
+  <div class="slideshow-container">
+    <div class="slide slide-home fade">
+      <img src="New folder/car.jpg" alt="Car pollution">
+    </div>
+    <div class="slide slide-home fade">
+      <img src="New folder/bottles.jpg" alt="Plastic bottles">
+    </div>
+    <div class="slide slide-home fade">
+      <img src="New folder/search.jpg" alt="Searching for microplastics">
+    </div>
+  </div>
+
+  <div class="card hover-card">
+    <div class="intro-box" id="intro" style="background: transparent; box-shadow: none; border: none; padding: 0;">
+      <h3 style="text-align: center; color: #1a237e;">Introduction</h3>
+
+      <p style="text-align: center; font-weight: bold; color: #2c3e50; font-size: 22px; line-height: 1.8;">
+        Today, microplastics are found almost everywhere, in oceans, soil, air, and even in the food and water we consume. Their widespread presence has raised serious concerns among scientists due to their potential impact on ecosystems and human health.
+      </p>
+      <p style="text-align: center; font-weight: bold; color: #2c3e50; font-size: 22px; line-height: 1.8;">
+        As research continues to uncover their effects, understanding microplastics has become essential for creating a more sustainable and healthier future.
+      </p>
+    </div>
+  </div>
+
+  <div class="card hover-card">
+    <h3 style="text-align: center; color: #1a237e;">Why This Topic Matters</h3>
+    <div style="text-align: center;">
+      <ul class="custom-bullet-list" style="display: inline-block; text-align: left;">
+      <li>Microplastics are difficult to remove once released into the environment</li>
+      <li>They can enter the food chain and reach humans</li>
+      <li>Their long-term health effects are still being studied</li>
+      <li>Plastic pollution is increasing globally</li>
+    </ul>
+    </div>
+  </div>
+
+  <div class="card hover-card">
+    <h3 style="text-align: center; color: #1a237e;">Vision</h3>
+    <p style="text-align: center; font-weight: bold; color: #2c3e50; font-size: 22px; line-height: 1.8;">
+      To raise awareness about microplastic pollution and its potential impact on human health, encouraging individuals and communities to make informed and sustainable choices.
+    </p>
+  </div>
+
+  <div class="card hover-card">
+    <h3 style="text-align: center; color: #1a237e;">Mission</h3>
+    <div style="text-align: center;">
+      <ul class="custom-bullet-list" style="display: inline-block; text-align: left;">
+      <li>To educate the public about sources and effects of microplastics</li>
+      <li>To simplify scientific knowledge for better understanding</li>
+      <li>To promote environmentally responsible behaviors</li>
+      <li>To highlight the importance of ongoing research</li>
+    </ul>
+    </div>
+  </div>
+
+  <div class="card hover-card">
+    <h3 style="text-align: center; color: #1a237e;">What You Will Learn</h3>
+    <p style="text-align: center; font-weight: bold; color: #2c3e50; font-size: 22px; line-height: 1.8;">Through this website, you will explore:</p>
+    <div style="text-align: center;">
+      <ul class="custom-bullet-list" style="display: inline-block; text-align: left;">
+      <li>Sources of microplastics in daily life</li>
+      <li>Their impact on ecosystems and human health</li>
+      <li>Current global concerns and future risks</li>
+      <li>Interesting facts and scientific insights</li>
+      <li>Interactive quiz to test your knowledge</li>
+    </ul>
+    </div>
+  </div>
+
+  <div class="card highlight-box" id="quick-insight">
+    <h3 style="text-align: center; color: #1a237e;">Quick Insight</h3>
+    <p style="text-align: center; font-weight: bold; color: #2c3e50; font-size: 20px; font-style: italic;">
+      "Microplastics are not just an environmental issue, they are a growing public health concern that connects science, society, and sustainability."
+    </p>
+  </div>
+
+</body>
+
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="stylesheet" href="style.css">
+  <title> Facts to know </title>
+</head>
+
+<body>
+  <nav>
+    <div id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="Microplastics.html">Microplastics</a>
+      <a href="Environmental impact.html">Environmental Impact</a>
+      <a href="Health Impact.html">Health Impact</a>
+      <a href="Future directions.html">Future directions</a>
+      <a href="fun facts.html">fun facts</a>
+      <a href="quiz.html">quiz</a>
+      <a href="References.html">References</a>
+      <a href="About.html">About</a>
+    </div>
+    <span class="hamburger" onclick="toggleMenu()">&#9776;</span>
+  </nav>
+
+  <script>
+    function toggleMenu() {
+      var links = document.getElementById("nav-links");
+      if (links.style.display === "none" || links.style.display === "") {
+        links.style.display = "flex";
+        links.style.flexDirection = "column";
+      } else {
+        links.style.display = "none";
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('.zoomable').forEach(item => {
+        item.addEventListener('click', () => {
+          item.classList.toggle('zoomed');
+        });
+      });
+
+      const heading = document.querySelector('.intro-content h1');
+      if (heading) {
+        const text = heading.textContent.trim();
+        heading.innerHTML = '';
+        text.split('').forEach((char, i) => {
+          const span = document.createElement('span');
+          span.textContent = char;
+          if (char === ' ') span.innerHTML = '&nbsp;';
+          span.style.display = 'inline-block';
+          span.style.opacity = '0';
+          span.style.animation = `dropLetter 0.4s ease forwards ${i * 0.05}s`;
+          heading.appendChild(span);
+        });
+      }
+    });
+  </script>
+
+  <div class="intro-section" style="background-image: url('New folder/download.jpg');">
+    <div class="intro-overlay"></div>
+    <div class="intro-content">
+      <h1
+        style="background: rgba(255,255,255,0.7); color: black; max-width: 800px; margin: 0 auto; padding: 20px; border-radius: 15px; font-size: 55px; text-shadow: none;">
+        Fun Facts</h1>
+      <p style="font-size: 22px; color: white; font-weight: bold;">Interesting insights about the microplastics world.
+      </p>
+    </div>
+  </div>
+
+  <style>
+    .fact-wrapper {
+      padding: 20px;
+      overflow-x: hidden;
+    }
+
+    .cloud {
+      background: white;
+      border-radius: 50px;
+      border: 2px solid #ff4d4d;
+      box-shadow: 0 0 15px rgba(255, 77, 77, 0.5);
+      padding: 30px 40px;
+      margin: 120px auto;
+      max-width: 650px;
+      position: relative;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .cloud:hover {
+      transform: scale(1.03);
+    }
+
+    .cloud::before,
+    .cloud::after {
+      content: '';
+      position: absolute;
+      background: white;
+      border-radius: 50%;
+      z-index: -1;
+    }
+
+    .cloud::before {
+      width: 120px;
+      height: 120px;
+      top: -50px;
+      left: 15%;
+    }
+
+    .cloud::after {
+      width: 160px;
+      height: 160px;
+      top: -70px;
+      right: 20%;
+    }
+
+    .cloud p {
+      color: #333;
+      font-size: 22px;
+      position: relative;
+      z-index: 10;
+      margin-bottom: 0;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .fact-num {
+      background: #ff4d4d;
+      color: white;
+      padding: 5px 20px;
+      border-radius: 20px;
+      font-size: 22px;
+      font-weight: bold;
+      display: inline-block;
+      margin-bottom: 5px;
+      position: relative;
+      z-index: 10;
+    }
+  </style>
+
+  <div class="fact-wrapper">
+
+    <div class="cloud">
+      <span class="fact-num">1</span>
+      <p>Microplastics are smaller than 5 mm — about the size of a sesame seed or even smaller, making them almost
+        invisible to the naked eye.</p>
+    </div>
+
+    <div class="cloud">
+      <span class="fact-num">2</span>
+      <p>Scientists have discovered microplastics not only in oceans but also in air, soil, and even rainwater!</p>
+    </div>
+
+    <div class="cloud">
+      <span class="fact-num">3</span>
+      <p>Humans may unknowingly consume thousands of microplastic particles every year through food and drinking water.
+      </p>
+    </div>
+
+    <div class="cloud">
+      <span class="fact-num">4</span>
+      <p>Washing a single load of synthetic clothes can release millions of tiny plastic fibers into wastewater.</p>
+    </div>
+
+    <div class="cloud">
+      <span class="fact-num">5</span>
+      <p>Microplastics have been found in seafood such as fish, shrimp, and shellfish, meaning they can enter our diet.
+      </p>
+    </div>
+
+    <div class="cloud">
+      <span class="fact-num">6</span>
+      <p>Some toothpaste and facial scrubs used to contain tiny plastic beads (microbeads), which directly contributed
+        to water pollution.</p>
+    </div>
+
+    <div class="cloud">
+      <span class="fact-num">7</span>
+      <p>Microplastics can travel long distances and have been detected in remote places like the Arctic and deep
+        oceans.</p>
+    </div>
+
+    <div class="cloud">
+      <span class="fact-num">8</span>
+      <p>Tiny plastic particles can act like “sponges,” absorbing harmful chemicals and carrying them into living
+        organisms.</p>
+    </div>
+
+    <div class="cloud">
+      <span class="fact-num">9</span>
+      <p>Even bottled water has been found to contain microplastics in some studies.</p>
+    </div>
+
+    <div class="cloud">
+      <span class="fact-num">10</span>
+      <p>Microplastics can break down even further into nanoplastics, which are so small they may enter cells and
+        tissues.</p>
+    </div>
+
+  </div>
+
+</body>
+
+</html>

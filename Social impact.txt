@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<link rel="stylesheet" href="style.css">
+<title>Social impact </title>
+</head>
+
+<body>
+ <nav style="background-color:#2c3e50; padding:15px;">
+  <a href="index.html" >Home</a>
+  <a href="Microplastics.html">Microplastics</a>
+  <a href="Environmental impact.html" >Environmental Impact</a>
+  <a href="Social Impact.html">Social Impact</a>
+  <a href="Future directions.html">Future directions</a>
+  <a href="fun facts.html" >fun facts</a>
+  <a href="quiz.html">quiz</a>
+</nav>
+
+  <h1>Social and Health Impact</h1>
+
+<h2>How Humans Encounter Microplastics</h2>
+
+<ul>
+    <li>Seafood consumption</li>
+    <li>Bottled drinking water</li>
+    <li>Table salt</li>
+  </ul>
+s
+
+<h2>Possible Health Concerns</h2>
+  <p>
+    Microplastics may carry toxic chemicals and harmful microorganisms,
+    which can pose risks to human health.
+  </p>
+
+  <h2>Why is This Issue Serious?</h2>
+  <ul>
+    <li>Rapid increase in global plastic production</li>
+    <li>Microplastics found in drinking water</li>
+    <li>Food safety concerns</li>
+    <li>Potential public health risks</li>
+    <li>Economic impacts on fisheries</li>
+  </ul>
+
+
+</body>
+
+</html>
+
